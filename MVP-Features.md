@@ -2,7 +2,7 @@
 * Core feature that allows users to upload audio (becoming an Artist) and other to listen to it.
 * As the Artist you can edit or delete the Audio.
 
-# **User Pages**
+# **Comments**
 * This feature allows for each user to have a page that displays their uploaded Audio.
 * The User can edit their displayed information.
 
@@ -10,7 +10,7 @@
 * While you listen to a song you can view the progress bar.
 * You can also click on the bar and move the positions around.
 
-## **Comments**
+## **User Page**
 * Each User will be able to comment on an Artist's audio.
 * Editing and Deleting of comments will be available to the comment owner.
 
